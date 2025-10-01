@@ -1,23 +1,27 @@
 import logo from './logo.svg';
 import './App.css';
-
+import Navbar from './components/Navbar';
+import {Container, Row, Col} from 'react-bootstrap';
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+     <Navbar/>
+     <Container>
+      <Row>
+         <Col md={6}>
+          <p>este es un proyecto</p>
+         
+
+         </Col>
+         <Col md={6}>
+          <p>este es otro texto</p>
+         
+
+         </Col>
+      </Row>
+     
+
+     </Container>
     </div>
   );
 }
